@@ -8,7 +8,7 @@
     <tr><td>French (Français)       </td><td><a href="Xreveal_FRA.ini">Xreveal_FRA.ini</a></td><td><!--FRA-->3.0.1</td><td>Andex, fansubmaniac</td></tr>
     <tr><td>Indonesian (Indonesia)  </td><td><a href="Xreveal_IND.ini">Xreveal_IND.ini</a></td><td><!--IND-->2.9.5</td><td><a href="https://github.com/naturbrilian">Lieba Natur Brilian (naturbrilian)</a></td></tr>
     <tr><td>Italian (Italiano)      </td><td><a href="Xreveal_ITA.ini">Xreveal_ITA.ini</a></td><td><!--ITA-->3.0.1</td><td><a href="https://github.com/bovirus">bovirus</a></td></tr>
-    <tr><td>Japanese (日本語)       </td><td><a href="Xreveal_JPN.ini">Xreveal_JPN.ini</a></td><td><!--JPN-->2.8.4</td><td><a href="https://github.com/reindex-ot">Re*Index.(ot_inc)</a></td></tr>
+    <tr><td>Japanese (日本語)       </td><td><a href="Xreveal_JPN.ini">Xreveal_JPN.ini</a></td><td><!--JPN-->3.0.2</td><td><a href="https://github.com/reindex-ot">Re*Index.(ot_inc)</a></td></tr>
     <tr><td>Korean (한국어)           </td><td><a href="Xreveal_KOR.ini">Xreveal_KOR.ini</a></td><td><!--KOR-->2.9.6</td><td><a href="https://github.com/VenusGirl">VenusGirl</a></td></tr>
     <tr><td>Polish (Polski)         </td><td><a href="Xreveal_PLK.ini">Xreveal_PLK.ini</a></td><td><!--PLK-->2.8.9</td><td>adijos, Fresta</td></tr>
     <tr><td>Russian (Русский)       </td><td><a href="Xreveal_RUS.ini">Xreveal_RUS.ini</a></td><td><!--RUS-->2.8.9</td><td>jekovcar</td></tr>
